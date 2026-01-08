@@ -1,0 +1,221 @@
+@import url("https://fonts.googleapis.com/css2?family=Reddit+Sans:ital,wght@0,200..900;1,200..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+}
+
+body {
+  background-color: white;
+  font-family: "Reddit Sans", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #1b1b1b;
+}
+
+main {
+  width: 393px;
+  height: 852px;
+  background-color: rgb(255, 255, 255);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 161px 132px 32px 130px 46px 300px 51px;
+}
+
+.mainCounter {
+  font-size: 132px;
+  height: fit-content;
+  font-weight: bold;
+  grid-column: 1/-1;
+  justify-self: center;
+  align-self: cneter;
+  line-height: 1;
+}
+
+.sectionsCounter {
+  font-size: 32px;
+  text-align: right;
+  margin-right: 50px;
+  line-height: 1;
+}
+
+.sumCounter {
+  font-size: 32px;
+  text-align: left;
+  margin-left: 40px;
+  line-height: 1;
+}
+
+.minusIcon {
+  width: 85px;
+  height: 85px;
+  justify-self: end;
+  margin-right: 10px;
+  align-self: center;
+}
+
+.plusIcon {
+  width: 85px;
+  height: 85px;
+  margin-left: 10px;
+  align-self: center;
+}
+
+.inputField {
+  /* contains the save, input and reset button*/
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-left: 5px;
+  margin-right: 5px;
+  grid-column: 1/-1;
+  gap: 10px;
+}
+
+.inputText {
+  width: 243px;
+  height: 44px;
+  background-color: ;
+  border-radius: ;
+  background-color: #d9d9d9;
+  border: none;
+  border-radius: 17px;
+  text-align: center;
+  transition: 0.3s;
+}
+.inputText:hover {
+  width: 250px;
+  height: 48px;
+  transition: 0.3s;
+}
+
+.inputText:active {
+  width: 250px;
+  height: 48px;
+  transition: 0.3s;
+  border: none;
+}
+
+.recetIcon {
+  width: 46px;
+  height: 46px;
+  transition: 0.3s;
+}
+.recetIcon:hover {
+  width: 55px;
+  height: 55px;
+  transition: 0.3s;
+  /* transition-delay: 0.4s; */
+}
+
+.addIcon {
+  width: 48px;
+  height: 48px;
+  transition: 0.3s;
+}
+
+.addIcon:hover {
+  width: 55px;
+  height: 55px;
+  transition: 0.3s;
+  /* transition-delay: 0.4s; */
+}
+
+.tooltip-container {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.tooltip-text {
+  line-height: 1;
+  visibility: hidden;
+  background-color: rgba(97, 97, 97, 0.1);
+  backdrop-filter: blur(8px);
+  color: #242424;
+  text-align: center;
+  padding: 6px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 17px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%; /*Position above the button*/
+  transform: translateX(-50%);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tooltip-container:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+  transition-delay: 0.4s;
+}
+
+.cardCountainer {
+  /*contains saved cards*/
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  height: 290px;
+  max-height: 260px;
+  gap: 25px;
+  grid-column: 1/-1;
+  margin-top: 35px;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+.savedCards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 312px;
+  height: 44px;
+  margin: 0px 10px;
+  border-radius: 17px;
+  background-color: #d9d9d9;
+}
+/* .savedCards:hover {
+  
+} */
+
+.savedCardsCounter {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1;
+  margin-left: 15px;
+  text-align: center;
+  width: 32px;
+}
+.savedCardsSectionName {
+  font-size: 16px;
+  font-weight: 200;
+  width: 174px;
+  height: 28px;
+  text-align: center;
+  align-self: center;
+  line-height: 1.7;
+}
+.savedCardsTrashIcon {
+  width: 36px;
+  height: 36px;
+  margin-right: 10px;
+  align-content: center;
+}
+
+.footer {
+  grid-column: 1/-1;
+  width: 51px;
+  height: 51px;
+  justify-self: center;
+}
